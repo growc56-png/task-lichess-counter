@@ -1,0 +1,38 @@
+#lichess-task-counter-widget {
+  position: fixed;
+  z-index: 2147483000;
+  top: 92px;
+  right: 20px;
+  width: 194px;
+  box-sizing: border-box;
+  padding: 13px 14px 11px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 13px;
+  background: #202329;
+  color: #f5f6f7;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.28);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.25;
+  letter-spacing: normal;
+  text-align: left;
+  user-select: none;
+}
+
+#lichess-task-counter-widget * { box-sizing: border-box; }
+#lichess-task-counter-widget .ltc-topline { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+#lichess-task-counter-widget .ltc-brand { display: flex; align-items: center; gap: 7px; color: #c4c9d2; font-size: 9px; font-weight: 800; letter-spacing: 1.05px; }
+#lichess-task-counter-widget .ltc-piece { color: #a6d66f; font-size: 17px; line-height: 1; }
+#lichess-task-counter-widget .ltc-collapse { width: 22px; height: 22px; padding: 0; border: 0; border-radius: 6px; background: #30353d; color: #cbd1d9; font-size: 17px; line-height: 20px; cursor: pointer; }
+#lichess-task-counter-widget .ltc-collapse:hover { background: #414852; }
+#lichess-task-counter-widget .ltc-main { padding-top: 11px; }
+#lichess-task-counter-widget .ltc-total { color: #a6d66f; font-size: 36px; font-weight: 750; line-height: 1.02; font-variant-numeric: tabular-nums; }
+#lichess-task-counter-widget .ltc-caption { margin-top: 3px; color: #aab1bb; font-size: 11px; }
+#lichess-task-counter-widget .ltc-divider { height: 1px; margin: 11px 0 9px; background: #3a4049; }
+#lichess-task-counter-widget .ltc-today-row { display: flex; justify-content: space-between; color: #c4c9d2; font-size: 11px; }
+#lichess-task-counter-widget .ltc-today-row strong { color: #fff; font-size: 12px; font-variant-numeric: tabular-nums; }
+#lichess-task-counter-widget .ltc-footer { margin-top: 9px; color: #858e9a; font-size: 9px; }
+#lichess-task-counter-widget.ltc-minimized { width: 194px; padding-bottom: 12px; }
+#lichess-task-counter-widget.ltc-minimized .ltc-main,
+#lichess-task-counter-widget.ltc-minimized .ltc-footer { display: none; }
+#lichess-task-counter-widget .ltc-bump { animation: ltc-bump 260ms ease-out; }
+@keyframes ltc-bump { 0% { transform: scale(1); } 45% { transform: scale(1.13); } 100% { transform: scale(1); } }

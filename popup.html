@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lichess Task Counter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup">
+    <header><span class="piece">♟</span><div><h1>Lichess Counter</h1><p>Твой прогресс в задачах</p></div></header>
+    <section class="total-card">
+      <span class="label">Всего решено</span>
+      <strong id="total">0</strong>
+    </section>
+    <section class="today-card">
+      <span>Сегодня</span><strong id="today">0</strong>
+    </section>
+    <p class="hint">Счётчик автоматически добавляет задачу после успешного решения на lichess.org/training.</p>
+    <button id="reset" type="button">Сбросить статистику</button>
+    <p id="status" role="status"></p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
